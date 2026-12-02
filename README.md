@@ -1,21 +1,23 @@
-<h2> Hi there, I'm Caio Jacintho! 👋 </h2>
+<h2>Hi there, I'm Caio Jacintho! 👋</h2>
 
-A Brazilian multiform designer working at the intersection of design, data and communication. I lead the Design team at <a href="https://www.iplan.rio/">IplanRio</a>, the technology agency of <a href="https://prefeitura.rio/">Rio de Janeiro City Hall</a>, shaping the city's digital future.
+Product designer based in São Paulo, Brazil. I lead product design at <a href="https://www.iplan.rio/">IplanRio</a>, the technology company of <a href="https://prefeitura.rio/">Rio de Janeiro City Hall</a>, and coordinate the <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper. I design digital products, design systems and data experiences.
 
-🌐 <a href="https://caiojacintho.work">caiojacintho.work</a>
+🌐 <a href="https://caiojacintho.work">caiojacintho.work</a> · 📄 <a href="https://caiojacintho.work/cv.pdf">CV</a>
 
 <h3>Experience</h3>
 <ul>
-<li><em>Head of Design</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – 2026)</li>
-<li><em>Product Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2023 – 2024)</li>
-<li><em>UI Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2022)</li>
-<li><em>Graphic Designer & Architect</em> — Multiple (2018 – 2021)</li>
+<li><em>Head of Design</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – present)</li>
+<li><em>Executive Coordinator</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
+<li><em>Founder & Product Designer</em> — <a href="https://caiojacintho.work/koty">Koty</a> (2026 – present)</li>
+<li><em>Product Designer</em> — Rivio, freelance (2025)</li>
+<li><em>Product Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2022 – 2024)</li>
+<li><em>Graphic Designer & Architect</em> — Freelance (2017 – 2021)</li>
 </ul>
 
 <h3>Education</h3>
 <ul>
 <li>Bachelor's Degree in Architecture and Urbanism — Universidade de São Paulo (2011 – 2016)</li>
-<li>Bachelor's Degree in Architecture and Urbanism — Universidad de Sevilla (2014 – 2015)</li>
+<li>Academic exchange in Architecture and Urbanism — Universidad de Sevilla (2014 – 2015)</li>
 </ul>
 
 <h3 align="left">Reach me</h3>
