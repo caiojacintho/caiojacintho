@@ -8,7 +8,6 @@ Product designer based in São Paulo, Brazil. I lead product design at <a href="
 <ul>
 <li><em>Head of Design</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – present)</li>
 <li><em>Executive Coordinator</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
-<li><em>Founder & Product Designer</em> — <a href="https://caiojacintho.work/koty">Koty</a> (2026 – present)</li>
 <li><em>Product Designer</em> — Rivio, freelance (2025)</li>
 <li><em>Product Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2022 – 2024)</li>
 <li><em>Graphic Designer & Architect</em> — Freelance (2017 – 2021)</li>
