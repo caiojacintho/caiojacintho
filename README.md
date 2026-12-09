@@ -1,14 +1,14 @@
 <h2>Hi there, I'm Caio Jacintho! 👋</h2>
 
-Product designer based in São Paulo, Brazil. I lead product design at <a href="https://www.iplan.rio/">IplanRio</a>, the technology company of <a href="https://prefeitura.rio/">Rio de Janeiro City Hall</a>, and coordinate the <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper. I design digital products, design systems and data experiences.
+Product designer based in São Paulo, Brazil. I lead product design at <a href="https://www.iplan.rio/">IplanRio</a>, the technology company of <a href="https://prefeitura.rio/">Rio de Janeiro City Hall</a>, where my team designs the city's digital products, from <a href="https://prefeitura.rio/">Pref.rio</a>, the new official portal, to the design system behind them. At Insper, I script, design and code the data stories and interactive visualizations of the <a href="https://cidados.insper.edu.br/">Cidados Portal</a>. I was also the founding product designer at Rivio, an AI healthtech now valued at over R$1 billion.
 
 🌐 <a href="https://caiojacintho.work">caiojacintho.work</a> · 📄 <a href="https://caiojacintho.work/cv.pdf">CV</a>
 
 <h3>Experience</h3>
 <ul>
-<li><em>Head of Design</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – present)</li>
-<li><em>Executive Coordinator</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
-<li><em>Product Designer</em> — Rivio, freelance (2025)</li>
+<li><em>Product Design Lead</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – present)</li>
+<li><em>Senior Product Designer</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
+<li><em>Founding Product Designer</em> — Rivio (2025)</li>
 <li><em>Product Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2022 – 2024)</li>
 <li><em>Graphic Designer & Architect</em> — Freelance (2017 – 2021)</li>
 </ul>
