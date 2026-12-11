@@ -6,7 +6,7 @@ Senior product designer based in São Paulo, Brazil. Most recently, I led produc
 
 <h3>Experience</h3>
 <ul>
-<li><em>Senior Product Designer</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
+<li><em>Creative Coder</em> — <a href="https://cidados.insper.edu.br/">Cidados Portal</a> at Insper (2024 – present)</li>
 <li><em>Senior Product Designer</em> — <a href="https://www.iplan.rio/">IplanRio</a> at Rio de Janeiro City Hall (2025 – 2026)</li>
 <li><em>Founding Product Designer</em> — Rivio (2025)</li>
 <li><em>Product Designer</em> — <a href="https://www.dados.rio/">Data Office</a> at Rio de Janeiro City Hall (2022 – 2024)</li>
